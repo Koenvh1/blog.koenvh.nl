@@ -1,6 +1,6 @@
-In maart schreef ik al over [de blockchainpilots die de overheid is gestart](https://blog.koenvh.nl/wat-is-er-met-alle-blockchainpilots-gebeurd). Kort samengevat: circa tien jaar geleden was de blockchain een enorme rage, en in die tijd zijn er vrij veel pilots gestart, ook door de overheid. Nu tien jaar later stelde ik die organisaties de vraag: hoe staat het met die pilot?
+In maart schreef ik al over [de blockchainpilots die de overheid is gestart](https://blog.koenvh.nl/wat-is-er-met-alle-blockchainpilots-gebeurd). Kort samengevat: circa tien jaar geleden was de blockchain een enorme rage, en in die tijd zijn er vrij veel pilots gestart, ook door de overheid. Nu tien jaar later heb ik die organisaties gevraagd wat er van hun pilot geworden is.
 
-Na een heel aantal e-mails, telefoongesprekken, en brieven (die fysieke dingen van papier, toch altijd spannend om een brief van het CJIB op de mat te krijgen) zijn praktisch alle antwoorden binnen. Om maar gelijk met de deur in huis te vallen: **van de 32 projecten is er één verder gekomen dan de pilotfase**. Voor velen zal dit resultaat niet als een verrassing komen. Desalniettemin blijft het interessant om te weten *waarom* dit geen succes is geworden. 
+Na een heel aantal e-mails, telefoongesprekken, en brieven (die fysieke dingen van papier, toch altijd spannend om een brief van het CJIB op de mat te krijgen) zijn praktisch alle antwoorden binnen. Om maar gelijk met de deur in huis te vallen: **van de 32 projecten is er één verder gekomen dan de pilotfase**. Voor velen zal dit resultaat niet als een verrassing komen; desalniettemin blijft het interessant om te weten *waarom* dit geen succes is geworden. 
 
 ## Het succesverhaal
 Maar voordat we daarin duiken, laten we beginnen bij het project dat wél verder is gekomen dan een pilot (en door henzelf als succes wordt omschreven): de EnergieKnip (of EnergyKnip, ik heb beide varianten langs zien komen) van de Gemeente Emmen. Dit is de beschrijving van het project aldus het [persbericht](https://ondernemendemmen.nl/app/uploads/2022/01/PERSBERICHT-BLOCKCHAINLAB-DRENTHE-RBA3.pdf):
@@ -27,6 +27,7 @@ En dan is er nog een vrij grote groep waar er niets meer teruggevonden kon worde
 Er is nog één geval dat ik apart wil uitlichten: de Belastingdienst is in 2017 met een pilot (of eigenlijk meerdere) gestart, en die lopen nog steeds. Aangezien de vraag was "welke projecten zijn verder gekomen dan de pilot?" neem ik ze niet daarin niet mee, maar ook na negen jaar opstarten is het nog te vroeg om het af te schrijven als een mislukking.
 
 ## Alle projecten op een rij
+Ik heb getracht per organisatie kort samen te vatten wat er van de pilot destijds geworden is:
 
 | **Organisatie** | **Blockchaininitiatief** | **Uitkomst** |
 |----|----|----|
@@ -69,7 +70,7 @@ Wat frappant is, is dat in vrij weinig van de stukken staat _waarom_ de blockcha
 Wat ik uit de telefoongesprekken, e-mails, brieven, e.d. heb gehaald is dat in veel van deze gevallen het middel (de blockchain) vaststond, maar het doel nog niet. Een beetje als wanneer ik tofu in de koelkast vind die bijna aan de datum is: ik moet nog iets maken met tofu, maar wat weet ik nog niet. Een aantal projecten zijn ook later doorgegaan zonder het blockchaincomponent.
 
 ## Conclusie
-Ik denk dat we gerust kunnen stellen dat de blockchainhype van 2017 -- waarin beloofd werd dat in de toekomst alles in de blockchain zal staan -- geen realiteit is geworden.
+Ik denk dat we gerust kunnen stellen dat de blockchainhype van 2017 – waarin beloofd werd dat in de toekomst alles in de blockchain zal staan – geen realiteit is geworden.
 
 Bij de meeste projecten was er geen evaluatie gemaakt, en dat is jammer, want er zijn denk ik wel veel goede lessen uit te trekken die verder gaan dan de blockchain. Een voorbeeld is dat persoonsgegevens opslaan in de blockchain lastig vereenbaar is met de AVG, waarin het recht staat op onder andere rectificatie en vergetelheid. Datzelfde speelt ook bij bijvoorbeeld generatieve kunstmatige intelligentie, waar het risico bestaat dat persoonsgegevens onderdeel worden van een model en op hele andere plekken weer opduiken.
 
