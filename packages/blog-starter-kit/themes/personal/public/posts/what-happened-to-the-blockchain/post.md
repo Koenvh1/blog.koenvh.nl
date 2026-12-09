@@ -2,14 +2,14 @@ In maart schreef ik over [de blockchainpilots die de overheid is gestart](https:
 
 Na een heel aantal e-mails, telefoongesprekken, en brieven (die fysieke dingen van papier, toch altijd spannend om een brief van het CJIB op de mat te krijgen) zijn praktisch alle antwoorden binnen. Om maar gelijk met de deur in huis te vallen: **van de 32 projecten is er één verder gekomen dan de pilotfase**. Voor velen zal dit resultaat niet als een verrassing komen. Desalniettemin blijft het interessant om te weten *waarom* dit geen succes is geworden. 
 
-# Het succesverhaal
+## Het succesverhaal
 Maar voordat we daarin duiken, laten we beginnen bij het project dat wél verder is gekomen dan een pilot (en door henzelf als succes wordt omschreven): de EnergieKnip (of EnergyKnip, ik heb beide varianten langs zien komen) van de Gemeente Emmen. Dit is de beschrijving van het project aldus het [persbericht](https://ondernemendemmen.nl/app/uploads/2022/01/PERSBERICHT-BLOCKCHAINLAB-DRENTHE-RBA3.pdf):
 
 > De gemeente Emmen heeft een nieuwe manier geïntroduceerd om inwoners te helpen energie te besparen: de EnergieKnip. Dat is een app waarmee je als inwoner punten kunt verdienen voor gratis bespaarboxen door vragen te beantwoorden. Met de producten uit de bespaarbox kun je thuis energie besparen en heb je dus een lagere energierekening. De App is in Emmen zelf ontwikkeld en blockchaintechnologie speelt hierbij een hoofdrol.
 
 De cynicus zal waarschijnlijk direct zeggen dat hier geen blockchain voor nodig is, en dat klopt: de gemeente Emmen is niet de enige die subsidie geeft voor verduurzaming, maar wel de enige die het in de blockchain doet. Toevallig heb ik van dit project ook de kostenverdeling ontvangen, en in dit geval is er ook €490.700,- aan subsidie vanuit het Rijk gekomen, waarvan €223.850,- ook direct aan bespaarmaatregelen zijn uitgegeven (vooral cadeaukaarten voor isolatiemateriaal e.d.). Die subsidie is gegeven vanwege de blockchain. Of dit dan vanuit technisch perspectief een zinnig gebruik is van de blockchain, of dat dit veel simpeler had gekund, valt te bediscussiëren. Ongeacht de technische kant blijft dat dit project wel is uitgevoerd en is gelukt, of de brievenbusborstel nou in de blockchain zit of niet.
 
-# De overige 31
+## De overige 31
 De meeste projecten zijn niet verder gekomen dan een pilot (als het al tot een pilot gekomen is). De redenen waarom verschillen en zijn natuurlijk uniek per project, en niet per se verwant aan de blockchain. Dit zijn de belangrijkste redenen die losstaan van de blockchain:
 
 1. Bij een heel aantal heeft dat weinig met de blockchain te maken, maar meer dat het project zelf overbodig is geworden of overgegaan is in iets anders (door bijvoorbeeld een veranderende politieke wind);
@@ -26,7 +26,7 @@ En dan is er nog een vrij grote groep waar er niets meer teruggevonden kon worde
 
 Er is nog één geval dat ik apart wil uitlichten: de Belastingdienst is in 2017 met een pilot (of eigenlijk meerdere) gestart, en die lopen nog steeds. Aangezien de vraag was "welke projecten zijn verder gekomen dan de pilot?" neem ik ze niet daarin niet mee, maar ook na negen jaar opstarten is het nog te vroeg om het af te schrijven als een mislukking.
 
-# Alle projecten op een rij
+## Alle projecten op een rij
 
 | **Organisatie** | **Blockchaininitiatief** | **Uitkomst** |
 |----|----|----|
@@ -63,12 +63,12 @@ Er is nog één geval dat ik apart wil uitlichten: de Belastingdienst is in 2017
 | Zorginstituut Nederland | Kraamzorg | Het project was technisch succesvol. Het toonde o.a. aan dat federatief data delen i.c.m. digitale identiteiten mogelijk was. Het heeft geen opvolging in de praktijk gekregen binnen de kraamzorg. |
 | Provincie Zuid-Holland | Handel energie | Geen belangstelling vanuit leveranciers, bouwblokken niet "ready" genoeg, geen subsidie meer en daardoor geen pilot geworden. |
 
-# Een middel of een doel an sich?
+## Een middel of een doel?
 Wat frappant is, is dat in vrij weinig van de stukken staat _waarom_ de blockchain een goed middel is om het doel te bereiken. De enige plek waar ik tegen ben gekomen waarom de blockchain toegepast moet worden is in rapporten van consultancybureaus, die _toevallig_ ook blockchaindiensten aanbieden (en dat ook nog benadrukken op de laatste dia in hun presentatie). 
 
 Wat ik uit de telefoongesprekken e.d. heb gehaald is dat in veel van deze gevallen het middel (de blockchain) vaststond, maar het doel nog niet. Een beetje als wanneer ik tofu in de koelkast vind die bijna aan de datum is: ik moet nog iets maken met tofu, maar wat weet ik nog niet. Een aantal projecten zijn ook later doorgegaan zonder het blockchaincomponent.
 
-# Conclusie
+## Conclusie
 Ik denk dat we gerust kunnen stellen dat de blockchainhype van 2017, waarin beloofd werd dat in de toekomst alles in de blockchain zal staan, geen realiteit is geworden.
 
 Bij de meeste projecten was er geen evaluatie gemaakt, en dat is jammer, want er zijn denk ik wel veel goede lessen uit te trekken die verder gaan dan de blockchain. Een voorbeeld is dat persoonsgegevens opslaan in de blockchain lastig vereenbaar is met de AVG, waarin het recht staat op onder andere rectificatie en vergetelheid. Datzelfde speelt ook bij bijvoorbeeld generatieve kunstmatige intelligentie, waar het risico bestaat dat persoonsgegevens onderdeel worden van een model en op hele andere plekken weer opduiken.
