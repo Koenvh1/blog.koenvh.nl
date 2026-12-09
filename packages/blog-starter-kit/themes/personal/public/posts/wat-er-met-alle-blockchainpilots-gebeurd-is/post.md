@@ -29,6 +29,7 @@ Er is nog één geval dat ik apart wil uitlichten: de Belastingdienst is in 2017
 ## Alle projecten op een rij
 
 | **Organisatie** | **Blockchaininitiatief** | **Uitkomst** |
+|----|----|----|
 | Gemeente Amsterdam | PGB-proces | Tot een pilot is het niet gekomen omdat de verzekeraars PGB 2.0 gingen ontwikkelen.  |
 | Gemeente Arnhem + 7 andere gemeenten | GelrePas | Het doel was kennis te krijgen en use case aan te werken. Het valideren en realisatie lag buiten de scope van de pilot. |
 | Gemeente Barneveld | Duurzaamheidslening | Duurzaamheidslening is gestopt. |
